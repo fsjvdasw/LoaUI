@@ -28,3 +28,7 @@ href = "https://github.com/fsjvdasw/LoaUI"
 href = "https://github.com/fsjvdasw/LoaUI"
 label = "GitHub"
 position = "right"
+
+[home]
+enabled = true
+includeReadme = false
