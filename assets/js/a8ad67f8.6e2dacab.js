@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkdocs=self.webpackChunkdocs||[]).push([[928],{4410:s=>{s.exports=JSON.parse('{"sourceUrl":"https://github.com/fsjvdasw/liquid-ui/blob/main","baseUrl":"/liquid-ui/","classOrder":[],"apiCategories":[]}')}}]);
