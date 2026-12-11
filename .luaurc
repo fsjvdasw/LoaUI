@@ -1,0 +1,22 @@
+{
+    "languageMode": "nonstrict",
+    "globals": [
+        "writefile",
+        "readfile",
+        "appendfile",
+        "isfile",
+        "delfile",
+        "listfiles",
+        "makefolder",
+        "isfolder",
+        "delfolder",
+        "getcustomasset",
+        "getgenv",
+        "gethui",
+        "setclipboard",
+        "loadstring",
+        "request",
+        "http_request",
+        "identifyexecutor"
+    ]
+}

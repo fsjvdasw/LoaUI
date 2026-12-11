@@ -1,0 +1,49 @@
+title = "Liquid"
+gitRepoUrl = "https://github.com/fsjvdasw/liquid-ui"
+gitSourceBranch = "main"
+changelog = false
+classOrder = []
+
+[docusaurus]
+organizationName = "fsjvdasw"
+projectName = "liquid-ui"
+url = "https://fsjvdasw.github.io"
+baseUrl = "/liquid-ui"
+tagline = "Liquid glass interface library for Roblox script hubs"
+onBrokenLinks = "warn"
+onBrokenMarkdownLinks = "warn"
+
+[footer]
+style = "dark"
+copyright = "Copyright 2026 fsjvdasw. Built with Moonwave and Docusaurus."
+
+[[footer.links]]
+title = "Project"
+
+[[footer.links.items]]
+label = "GitHub"
+href = "https://github.com/fsjvdasw/liquid-ui"
+
+[[navbar.items]]
+href = "https://github.com/fsjvdasw/liquid-ui"
+label = "GitHub"
+position = "right"
+
+[home]
+enabled = true
+includeReadme = true
+
+[[home.features]]
+title = "Liquid glass surface"
+description = "Frosted glass panels, soft rim light and an obsidian base that stays readable over any game."
+image = "https://raw.githubusercontent.com/fsjvdasw/liquid-ui/main/.github/assets/feature-glass.jpg"
+
+[[home.features]]
+title = "Seventeen elements"
+description = "Buttons, toggles, sliders, dropdowns, inputs, keybinds, color pickers, stats, progress, console, text, dividers, tags, notifications, popups and config saving."
+image = "https://raw.githubusercontent.com/fsjvdasw/liquid-ui/main/.github/assets/feature-elements.jpg"
+
+[[home.features]]
+title = "Welcome toast"
+description = "The player sees their own avatar and display name when your script loads the interface."
+image = "https://raw.githubusercontent.com/fsjvdasw/liquid-ui/main/.github/assets/feature-welcome.jpg"

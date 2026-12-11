@@ -1,0 +1,12 @@
+{
+  "rules": [
+    "remove_comments",
+    "remove_types",
+    "rename_variables",
+    "compute_expression",
+    "remove_unused_if_branch",
+    "remove_unused_while",
+    "remove_empty_do",
+    "remove_spaces"
+  ]
+}
