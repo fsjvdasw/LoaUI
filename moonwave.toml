@@ -9,7 +9,7 @@ organizationName = "fsjvdasw"
 projectName = "LoaUI"
 url = "https://fsjvdasw.github.io"
 baseUrl = "/LoaUI"
-tagline = "LoaUI glass interface library for Roblox script hubs"
+tagline = "Interface library for Roblox script hubs"
 onBrokenLinks = "warn"
 onBrokenMarkdownLinks = "warn"
 
@@ -28,22 +28,3 @@ href = "https://github.com/fsjvdasw/LoaUI"
 href = "https://github.com/fsjvdasw/LoaUI"
 label = "GitHub"
 position = "right"
-
-[home]
-enabled = true
-includeReadme = true
-
-[[home.features]]
-title = "LoaUI glass surface"
-description = "Frosted glass panels, soft rim light and an obsidian base that stays readable over any game."
-image = "https://raw.githubusercontent.com/fsjvdasw/LoaUI/main/.github/assets/feature-glass.jpg"
-
-[[home.features]]
-title = "Seventeen elements"
-description = "Buttons, toggles, sliders, dropdowns, inputs, keybinds, color pickers, stats, progress, console, text, dividers, tags, notifications, popups and config saving."
-image = "https://raw.githubusercontent.com/fsjvdasw/LoaUI/main/.github/assets/feature-elements.jpg"
-
-[[home.features]]
-title = "Welcome toast"
-description = "The player sees their own avatar and display name when your script loads the interface."
-image = "https://raw.githubusercontent.com/fsjvdasw/LoaUI/main/.github/assets/feature-welcome.jpg"

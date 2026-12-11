@@ -1,17 +1,16 @@
 # LoaUI
 
-LoaUI is a free and open source interface library for Roblox script hubs. It draws a frosted liquid glass window over an obsidian base, ships seventeen elements, saves configs to disk, loads icons from the Footagesus icon set, and greets the player with a welcome toast that shows their avatar and display name.
-
-The whole library is one minified file. Load it with `loadstring`, then build your menu.
+A free and open source interface library for Roblox script hubs. LoaUI draws a frosted glass window over an obsidian base, ships seventeen elements, saves configs to disk, and greets the player with a welcome toast that shows their avatar and display name.
 
 ## Install
+
+Load the minified file with `loadstring`, then build your menu.
 
 ```lua
 local LoaUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/fsjvdasw/LoaUI/main/dist/LoaUI.luau"))()
 
 local Window = LoaUI:CreateWindow({
 	Title = "LoaUI",
-	Subtitle = "v1.0.0",
 	ToggleKey = Enum.KeyCode.RightShift,
 })
 
@@ -26,48 +25,20 @@ Main:CreateButton({
 })
 ```
 
-A larger example with every element is in [`example/client.luau`](example/client.luau).
-
 ## Elements
 
-- Button, toggle, slider, dropdown, input, keybind, color picker
-- Stat, progress, console, text, divider, tag
-- Notifications, popups
-- Config saving with automatic writes
-- Icons from the Footagesus icon library
-- Welcome toast with the player avatar and display name
+Button, toggle, slider, dropdown, input, keybind, color picker, stat, progress, console, text, divider, tag, notifications, popups, config saving and icons.
 
 ## Docs
 
-Full guides are in [`docs/`](docs) and publish with Moonwave. The build config is [`moonwave.toml`](moonwave.toml).
+Read the guides in the documentation sidebar. Start with [Installation](docs/Installation), then [Window](docs/Window) and [Elements](docs/Elements).
 
-## Build
+The full example is in [`example/client.luau`](https://github.com/fsjvdasw/LoaUI/blob/main/example/client.luau). Build and test notes are in [`CONTRIBUTING.md`](https://github.com/fsjvdasw/LoaUI/blob/main/CONTRIBUTING.md).
 
-The source lives in `src`. The build script joins the modules into one file, then darklua minifies it.
+## Credits
 
-```sh
-node scripts/build.mjs
-```
-
-Output:
-
-- `dist/LoaUI.luau`, the minified file that users load
-- `dist/LoaUI.debug.luau`, the same file without minification, for reading stack traces
-
-## Test
-
-The smoke test runs the library in a headless Luau runtime with a small Roblox API stub. It builds a window, creates every element, clicks controls, saves and loads a config, then destroys the window.
-
-```sh
-node scripts/test.mjs
-```
-
-Set `LUAU_BIN` if the Luau interpreter is not at the default path.
-
-## Icons
-
-Icons come from [Footagesus/Icons](https://github.com/Footagesus/Icons). LoaUI loads that library at runtime and falls back to text only labels when the executor blocks it.
+Icons come from [Footagesus/Icons](https://github.com/Footagesus/Icons). The build uses [darklua](https://darklua.com).
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](https://github.com/fsjvdasw/LoaUI/blob/main/LICENSE).
