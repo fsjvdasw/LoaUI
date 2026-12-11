@@ -117,8 +117,8 @@ emit(records.get(path.resolve(entry)));
 
 fs.mkdirSync(distDir, { recursive: true });
 const bundle = chunks.join("\n") + "\n";
-const debugFile = path.join(distDir, "Liquid.debug.luau");
-const minifiedFile = path.join(distDir, "Liquid.luau");
+const debugFile = path.join(distDir, "LoaUI.debug.luau");
+const minifiedFile = path.join(distDir, "LoaUI.luau");
 
 fs.writeFileSync(debugFile, bundle);
 runDarklua(["process", debugFile, minifiedFile, "--config", ".darklua.json", "--format", "dense"]);
@@ -128,5 +128,5 @@ const minifiedSize = fs.statSync(minifiedFile).size;
 const modules = records.size;
 
 console.log(`bundled ${modules} modules`);
-console.log(`dist/Liquid.debug.luau  ${(debugSize / 1024).toFixed(1)} KiB`);
-console.log(`dist/Liquid.luau        ${(minifiedSize / 1024).toFixed(1)} KiB`);
+console.log(`dist/LoaUI.debug.luau  ${(debugSize / 1024).toFixed(1)} KiB`);
+console.log(`dist/LoaUI.luau        ${(minifiedSize / 1024).toFixed(1)} KiB`);

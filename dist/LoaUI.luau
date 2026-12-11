@@ -16,7 +16,7 @@ if h then(g.Transparency or 0)else 1 i.Size=g.Size or UDim2.fromOffset(16,16)i.
 Position=g.Position i.AnchorPoint=g.AnchorPoint i.ImageColor3=g.Color or Color3.
 fromRGB(255,255,255)i.ZIndex=g.ZIndex i.Name=g.Name or'Icon'i.Visible=h~=nil i.
 ScaleType=Enum.ScaleType.Fit i.Parent=e return i end return a end)()local b=(
-function()local b=game:GetService('HttpService')local c={}c.root='Liquid'
+function()local b=game:GetService('HttpService')local c={}c.root='LoaUI'
 local function available()return type(writefile)=='function'and type(readfile)==
 'function'and type(isfile)=='function'and type(makefolder)=='function'end
 function c.ready()return available()end local function placeFolder()return c.
@@ -951,7 +951,7 @@ return J end end local I=game:GetService('CoreGui')local J=pcall(function()local
 J=Instance.new('Folder')J.Parent=I J:Destroy()end)if J then return I end return
 E.LocalPlayer:WaitForChild('PlayerGui')end function G.new(H,I)I=I or{}local J=
 setmetatable({},G)J.library=H J.theme=I.Theme or H.theme J.properties=I J.title=
-I.Title or I.title or'Liquid'J.subtitle=I.Subtitle or I.subtitle or''J.icon=I.
+I.Title or I.title or'LoaUI'J.subtitle=I.Subtitle or I.subtitle or''J.icon=I.
 Icon or I.icon or'droplets'J.size=I.Size or J.theme.WindowSize J.configName=I.
 ConfigName or'config'J.autoSave=I.AutoSave~=false J.toggleKey=I.ToggleKey J.tabs
 ={}J.controls={}J.connections={}J.notifications={}J.toasts={}J.notificationOrder
@@ -962,15 +962,15 @@ _bindInput()J:_intro()if I.Welcome~=false then task.delay(I.WelcomeDelay or 0.85
 local L=K.DisplayName local M=I.WelcomeText or'Welcome to'J:Toast({Avatar=if I.
 WelcomeAvatar==false then nil else K.UserId,Title=L,Subtitle=M..' '..J.title,
 Duration=I.WelcomeDuration or 6})end)end return J end function G:_createGui()
-local H=guiContainer()self.screenGui=x.new('ScreenGui',{Name='Liquid_'..
-tostring(math.random(100000,999999)),ResetOnSpawn=false,IgnoreGuiInset=true,
-DisplayOrder=500,ZIndexBehavior=Enum.ZIndexBehavior.Sibling,ClipToDeviceSafeArea
-=false})self.screenGui.Parent=H self.overlayLayer=x.new('Frame',{Parent=self.
-screenGui,Name='Overlay',BackgroundTransparency=1,Size=UDim2.fromScale(1,1),
-ZIndex=50,Active=false})self.notificationContainer=x.new('Frame',{Parent=self.
-screenGui,Name='Notifications',BackgroundTransparency=1,Size=UDim2.fromOffset(
-320,0),AutomaticSize=Enum.AutomaticSize.Y,Position=UDim2.new(1,-16,0,16),
-AnchorPoint=Vector2.new(1,0),ZIndex=80})x.new('UIListLayout',{Parent=self.
+local H=guiContainer()self.screenGui=x.new('ScreenGui',{Name='LoaUI_'..tostring(
+math.random(100000,999999)),ResetOnSpawn=false,IgnoreGuiInset=true,DisplayOrder=
+500,ZIndexBehavior=Enum.ZIndexBehavior.Sibling,ClipToDeviceSafeArea=false})self.
+screenGui.Parent=H self.overlayLayer=x.new('Frame',{Parent=self.screenGui,Name=
+'Overlay',BackgroundTransparency=1,Size=UDim2.fromScale(1,1),ZIndex=50,Active=
+false})self.notificationContainer=x.new('Frame',{Parent=self.screenGui,Name=
+'Notifications',BackgroundTransparency=1,Size=UDim2.fromOffset(320,0),
+AutomaticSize=Enum.AutomaticSize.Y,Position=UDim2.new(1,-16,0,16),AnchorPoint=
+Vector2.new(1,0),ZIndex=80})x.new('UIListLayout',{Parent=self.
 notificationContainer,FillDirection=Enum.FillDirection.Vertical,
 HorizontalAlignment=Enum.HorizontalAlignment.Right,SortOrder=Enum.SortOrder.
 LayoutOrder,Padding=UDim.new(0,8)})self.toastContainer=x.new('Frame',{Parent=

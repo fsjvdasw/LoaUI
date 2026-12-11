@@ -1,9 +1,9 @@
-local Liquid = loadstring(game:HttpGet("https://raw.githubusercontent.com/fsjvdasw/liquid-ui/main/dist/Liquid.luau"))()
+local LoaUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/fsjvdasw/LoaUI/main/dist/LoaUI.luau"))()
 
-Liquid:SetIcons("lucide")
+LoaUI:SetIcons("lucide")
 
-local Window = Liquid:CreateWindow({
-	Title = "Liquid",
+local Window = LoaUI:CreateWindow({
+	Title = "LoaUI",
 	Subtitle = "Script Hub Interface",
 	Icon = "droplets",
 	ToggleKey = Enum.KeyCode.RightShift,
@@ -120,7 +120,7 @@ Status:CreateTag({ Text = "Live", Icon = "dot", Color = Color3.fromRGB(112, 232,
 
 Status:CreateText({
 	Title = "About this build",
-	Content = "Liquid is a free and open source interface library for script hubs.",
+	Content = "LoaUI is a free and open source interface library for script hubs.",
 })
 
 local log = Status:CreateConsole({

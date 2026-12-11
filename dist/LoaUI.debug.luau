@@ -91,7 +91,7 @@ local HttpService = game:GetService("HttpService")
 
 local saving = {}
 
-saving.root = "Liquid"
+saving.root = "LoaUI"
 
 local function available()
 	return type(writefile) == "function"
@@ -4111,7 +4111,7 @@ function Window.new(library, properties)
 	self.library = library
 	self.theme = properties.Theme or library.theme
 	self.properties = properties
-	self.title = properties.Title or properties.title or "Liquid"
+	self.title = properties.Title or properties.title or "LoaUI"
 	self.subtitle = properties.Subtitle or properties.subtitle or ""
 	self.icon = properties.Icon or properties.icon or "droplets"
 	self.size = properties.Size or self.theme.WindowSize
@@ -4160,7 +4160,7 @@ end
 function Window:_createGui()
 	local container = guiContainer()
 	self.screenGui = create.new("ScreenGui", {
-		Name = "Liquid_" .. tostring(math.random(100000, 999999)),
+		Name = "LoaUI_" .. tostring(math.random(100000, 999999)),
 		ResetOnSpawn = false,
 		IgnoreGuiInset = true,
 		DisplayOrder = 500,
@@ -4705,25 +4705,25 @@ local saving = __m3
 local obsidian = __m4
 local windowModule = __m5
 
-local Liquid = {}
-Liquid.__index = Liquid
+local LoaUI = {}
+LoaUI.__index = LoaUI
 
-Liquid.Version = "1.0.0"
-Liquid.Themes = {
+LoaUI.Version = "1.0.0"
+LoaUI.Themes = {
 	Obsidian = obsidian,
 }
-Liquid.Icons = icons
-Liquid.Saving = saving
+LoaUI.Icons = icons
+LoaUI.Saving = saving
 
-local library = setmetatable({}, Liquid)
+local library = setmetatable({}, LoaUI)
 library.theme = obsidian
 library.window = nil
-library.Version = Liquid.Version
-library.Themes = Liquid.Themes
+library.Version = LoaUI.Version
+library.Themes = LoaUI.Themes
 
-function Liquid:SetTheme(themeTable)
+function LoaUI:SetTheme(themeTable)
 	if type(themeTable) == "string" then
-		local preset = Liquid.Themes[themeTable]
+		local preset = LoaUI.Themes[themeTable]
 		if preset then
 			self.theme = preset
 		end
@@ -4737,31 +4737,31 @@ function Liquid:SetTheme(themeTable)
 	return self.theme
 end
 
-function Liquid:SetIcons(iconType)
+function LoaUI:SetIcons(iconType)
 	icons.setType(iconType)
 end
 
-function Liquid:CreateWindow(properties)
+function LoaUI:CreateWindow(properties)
 	local window = windowModule.new(self, properties)
 	self.window = window
 	return window
 end
 
-function Liquid:Notify(properties)
+function LoaUI:Notify(properties)
 	if self.window then
 		return self.window:Notify(properties)
 	end
 	return nil
 end
 
-function Liquid:Toast(properties)
+function LoaUI:Toast(properties)
 	if self.window then
 		return self.window:Toast(properties)
 	end
 	return nil
 end
 
-function Liquid:Popup(properties)
+function LoaUI:Popup(properties)
 	if self.window then
 		return self.window:Popup(properties)
 	end

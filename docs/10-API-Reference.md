@@ -1,19 +1,19 @@
 # API reference
 
-This page lists every public function in Liquid 1.0.0.
+This page lists every public function in LoaUI 1.0.0.
 
 ## Library
 
 | Function | Returns | Notes |
 | --- | --- | --- |
-| `Liquid:CreateWindow(options)` | `Window` | Builds the interface and returns it |
-| `Liquid:SetTheme(theme)` | `table` | Merges a table into the theme, or loads a preset by name |
-| `Liquid:SetIcons(type)` | none | Sets the Footagesus icon set, default `lucide` |
-| `Liquid:Notify(options)` | `Notification` | Shortcut to the last window |
-| `Liquid:Toast(options)` | `Toast` | Shortcut to the last window |
-| `Liquid:Popup(options)` | `Popup` | Shortcut to the last window |
+| `LoaUI:CreateWindow(options)` | `Window` | Builds the interface and returns it |
+| `LoaUI:SetTheme(theme)` | `table` | Merges a table into the theme, or loads a preset by name |
+| `LoaUI:SetIcons(type)` | none | Sets the Footagesus icon set, default `lucide` |
+| `LoaUI:Notify(options)` | `Notification` | Shortcut to the last window |
+| `LoaUI:Toast(options)` | `Toast` | Shortcut to the last window |
+| `LoaUI:Popup(options)` | `Popup` | Shortcut to the last window |
 
-Fields: `Liquid.Version`, `Liquid.Themes`, `Liquid.Icons`, `Liquid.Saving`.
+Fields: `LoaUI.Version`, `LoaUI.Themes`, `LoaUI.Icons`, `LoaUI.Saving`.
 
 ## Window options
 
@@ -90,4 +90,4 @@ Every control has `Name`, `Flag` and `Destroy`.
 
 ## Events
 
-Elements do not expose signals. Pass a `Callback` instead. If a callback raises an error, Liquid catches it and shows an error notification, so one broken feature does not stop the interface.
+Elements do not expose signals. Pass a `Callback` instead. If a callback raises an error, LoaUI catches it and shows an error notification, so one broken feature does not stop the interface.

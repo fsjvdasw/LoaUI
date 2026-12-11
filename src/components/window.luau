@@ -39,7 +39,7 @@ function Window.new(library, properties)
 	self.library = library
 	self.theme = properties.Theme or library.theme
 	self.properties = properties
-	self.title = properties.Title or properties.title or "Liquid"
+	self.title = properties.Title or properties.title or "LoaUI"
 	self.subtitle = properties.Subtitle or properties.subtitle or ""
 	self.icon = properties.Icon or properties.icon or "droplets"
 	self.size = properties.Size or self.theme.WindowSize
@@ -88,7 +88,7 @@ end
 function Window:_createGui()
 	local container = guiContainer()
 	self.screenGui = create.new("ScreenGui", {
-		Name = "Liquid_" .. tostring(math.random(100000, 999999)),
+		Name = "LoaUI_" .. tostring(math.random(100000, 999999)),
 		ResetOnSpawn = false,
 		IgnoreGuiInset = true,
 		DisplayOrder = 500,

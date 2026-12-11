@@ -1,11 +1,11 @@
 # Welcome toast
 
-When a player runs your script, Liquid slides a glass pill down from the top of the screen. The pill shows the player headshot, their display name and the name of your interface. The animation fades in, settles, waits, then lifts away.
+When a player runs your script, LoaUI slides a glass pill down from the top of the screen. The pill shows the player headshot, their display name and the name of your interface. The animation fades in, settles, waits, then lifts away.
 
 The toast turns on by default.
 
 ```lua
-local Window = Liquid:CreateWindow({
+local Window = LoaUI:CreateWindow({
 	Title = "My Script",
 	Welcome = true,
 	WelcomeText = "Welcome back to",
@@ -29,7 +29,7 @@ The pill reads from `Players.LocalPlayer`, so the name is always local. It uses 
 - The pill starts above the screen and slides down with an exponential curve.
 - Hovering pauses the timer.
 - Clicking the pill closes it early.
-- Liquid keeps three toasts at once and closes the oldest.
+- LoaUI keeps three toasts at once and closes the oldest.
 
 ## Show it again
 

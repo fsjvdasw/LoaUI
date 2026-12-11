@@ -1,13 +1,13 @@
 # Theming
 
-Liquid ships one theme called `Obsidian`. It pairs a dark glass window with a cool accent and a soft white rim. You can change any color before you create the window.
+LoaUI ships one theme called `Obsidian`. It pairs a dark glass window with a cool accent and a soft white rim. You can change any color before you create the window.
 
 ## Change one color
 
 ```lua
-Liquid:SetTheme({ Accent = Color3.fromRGB(180, 150, 255) })
+LoaUI:SetTheme({ Accent = Color3.fromRGB(180, 150, 255) })
 
-local Window = Liquid:CreateWindow({ Title = "Violet" })
+local Window = LoaUI:CreateWindow({ Title = "Violet" })
 ```
 
 `SetTheme` merges the table into the active theme. Keys you leave out stay the same.
@@ -15,7 +15,7 @@ local Window = Liquid:CreateWindow({ Title = "Violet" })
 ## Load a preset
 
 ```lua
-Liquid:SetTheme("Obsidian")
+LoaUI:SetTheme("Obsidian")
 ```
 
 ## Theme keys
@@ -78,8 +78,8 @@ local cyan = {
 	}),
 }
 
-Liquid:SetTheme(cyan)
-local Window = Liquid:CreateWindow({ Title = "Cyan build" })
+LoaUI:SetTheme(cyan)
+local Window = LoaUI:CreateWindow({ Title = "Cyan build" })
 ```
 
 Set the theme before the first window. Controls read the colors when they are built, so a later change only affects new elements.

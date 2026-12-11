@@ -211,7 +211,7 @@ Methods: `Console:Log(text, color)`, `Console:Clear()`, `Console:SetTitle(text)`
 ```lua
 Tab:CreateText({
 	Title = "About",
-	Content = "Liquid is a free interface library.",
+	Content = "LoaUI is a free interface library.",
 })
 ```
 

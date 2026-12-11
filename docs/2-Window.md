@@ -3,8 +3,8 @@
 Every interface starts with one window. `CreateWindow` returns the window object that owns tabs, notifications, popups and configs.
 
 ```lua
-local Window = Liquid:CreateWindow({
-	Title = "Liquid",
+local Window = LoaUI:CreateWindow({
+	Title = "LoaUI",
 	Subtitle = "Script Hub Interface",
 	Icon = "droplets",
 	ToggleKey = Enum.KeyCode.RightShift,
@@ -17,7 +17,7 @@ local Window = Liquid:CreateWindow({
 
 | Option | Type | Default | Meaning |
 | --- | --- | --- | --- |
-| `Title` | string | `"Liquid"` | Name in the title bar and the welcome toast |
+| `Title` | string | `"LoaUI"` | Name in the title bar and the welcome toast |
 | `Subtitle` | string | `""` | Smaller line under the title |
 | `Icon` | string | `"droplets"` | Footagesus icon name for the logo |
 | `Size` | `UDim2` | `632 x 442` | Window size |

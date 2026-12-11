@@ -63,7 +63,7 @@ Button styles are `Primary`, `Secondary` and `Danger`. The popup closes before t
 
 ## Toast
 
-A toast is a glass pill at the top of the screen. Liquid uses it for the welcome message.
+A toast is a glass pill at the top of the screen. LoaUI uses it for the welcome message.
 
 ```lua
 Window:Toast({

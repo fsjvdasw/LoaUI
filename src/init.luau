@@ -3,25 +3,25 @@ local saving = require("./utility/saving")
 local obsidian = require("./themes/obsidian")
 local windowModule = require("./components/window")
 
-local Liquid = {}
-Liquid.__index = Liquid
+local LoaUI = {}
+LoaUI.__index = LoaUI
 
-Liquid.Version = "1.0.0"
-Liquid.Themes = {
+LoaUI.Version = "1.0.0"
+LoaUI.Themes = {
 	Obsidian = obsidian,
 }
-Liquid.Icons = icons
-Liquid.Saving = saving
+LoaUI.Icons = icons
+LoaUI.Saving = saving
 
-local library = setmetatable({}, Liquid)
+local library = setmetatable({}, LoaUI)
 library.theme = obsidian
 library.window = nil
-library.Version = Liquid.Version
-library.Themes = Liquid.Themes
+library.Version = LoaUI.Version
+library.Themes = LoaUI.Themes
 
-function Liquid:SetTheme(themeTable)
+function LoaUI:SetTheme(themeTable)
 	if type(themeTable) == "string" then
-		local preset = Liquid.Themes[themeTable]
+		local preset = LoaUI.Themes[themeTable]
 		if preset then
 			self.theme = preset
 		end
@@ -35,31 +35,31 @@ function Liquid:SetTheme(themeTable)
 	return self.theme
 end
 
-function Liquid:SetIcons(iconType)
+function LoaUI:SetIcons(iconType)
 	icons.setType(iconType)
 end
 
-function Liquid:CreateWindow(properties)
+function LoaUI:CreateWindow(properties)
 	local window = windowModule.new(self, properties)
 	self.window = window
 	return window
 end
 
-function Liquid:Notify(properties)
+function LoaUI:Notify(properties)
 	if self.window then
 		return self.window:Notify(properties)
 	end
 	return nil
 end
 
-function Liquid:Toast(properties)
+function LoaUI:Toast(properties)
 	if self.window then
 		return self.window:Toast(properties)
 	end
 	return nil
 end
 
-function Liquid:Popup(properties)
+function LoaUI:Popup(properties)
 	if self.window then
 		return self.window:Popup(properties)
 	end

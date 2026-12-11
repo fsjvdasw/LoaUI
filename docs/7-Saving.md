@@ -1,20 +1,20 @@
 # Saving
 
-Liquid writes every flagged control to a JSON file, then restores the values later. This works without extra code because each control registers itself when you create it.
+LoaUI writes every flagged control to a JSON file, then restores the values later. This works without extra code because each control registers itself when you create it.
 
 ## Automatic saving
 
-`AutoSave` is on by default. Two seconds after the last change, Liquid writes a file named after `ConfigName`.
+`AutoSave` is on by default. Two seconds after the last change, LoaUI writes a file named after `ConfigName`.
 
 ```lua
-local Window = Liquid:CreateWindow({
+local Window = LoaUI:CreateWindow({
 	Title = "My Script",
 	ConfigName = "main",
 	AutoSave = true,
 })
 ```
 
-Files live in `Liquid/<PlaceId>/<ConfigName>.json`. The place id keeps configs from different games apart.
+Files live in `LoaUI/<PlaceId>/<ConfigName>.json`. The place id keeps configs from different games apart.
 
 ## Manual saving
 
@@ -35,7 +35,7 @@ Window:SetAutoSave(false)
 
 ## Flags
 
-A control is saved under `Flag`. Without a flag, Liquid uses `Name`.
+A control is saved under `Flag`. Without a flag, LoaUI uses `Name`.
 
 ```lua
 Tab:CreateSlider({
@@ -74,4 +74,4 @@ Loaded values apply to the controls and run their callbacks, so your features up
 
 ## When saving is not available
 
-Some executors block file functions. Liquid checks `writefile`, `readfile`, `isfile` and `makefolder` before it writes. When they are missing, `Save` returns `false` and a message. The window and every control keep working.
+Some executors block file functions. LoaUI checks `writefile`, `readfile`, `isfile` and `makefolder` before it writes. When they are missing, `Save` returns `false` and a message. The window and every control keep working.

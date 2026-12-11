@@ -6,12 +6,12 @@ import { fileURLToPath } from "node:url";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "..");
-const bundleName = process.env.LIQUID_BUNDLE === "min" ? "Liquid.luau" : "Liquid.debug.luau";
+const bundleName = process.env.LIQUID_BUNDLE === "min" ? "LoaUI.luau" : "LoaUI.debug.luau";
 const stub = fs.readFileSync(path.join(root, "tests", "stub.luau"), "utf8");
 const bundle = fs.readFileSync(path.join(root, "dist", bundleName), "utf8");
 const driver = fs.readFileSync(path.join(root, "tests", "smoke.luau"), "utf8");
 
-const source = `${stub}\nlocal Liquid = (function()\n${bundle}\nend)()\n${driver}`;
+const source = `${stub}\nlocal LoaUI = (function()\n${bundle}\nend)()\n${driver}`;
 const target = path.join(os.tmpdir(), `liquid-smoke-${Date.now()}.luau`);
 fs.writeFileSync(target, source);
 

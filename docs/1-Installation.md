@@ -1,14 +1,14 @@
 # Installation
 
-Liquid is one file. You do not add it to Roblox Studio. Your script loads it at runtime with `loadstring`.
+LoaUI is one file. You do not add it to Roblox Studio. Your script loads it at runtime with `loadstring`.
 
 ## Load the library
 
 ```lua
-local Liquid = loadstring(game:HttpGet("https://raw.githubusercontent.com/fsjvdasw/liquid-ui/main/dist/Liquid.luau"))()
+local LoaUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/fsjvdasw/LoaUI/main/dist/LoaUI.luau"))()
 ```
 
-`dist/Liquid.luau` is the minified build. If you want readable stack traces while you develop, load `dist/Liquid.debug.luau` instead. Both files export the same API.
+`dist/LoaUI.luau` is the minified build. If you want readable stack traces while you develop, load `dist/LoaUI.debug.luau` instead. Both files export the same API.
 
 ## Requirements
 
@@ -19,14 +19,14 @@ local Liquid = loadstring(game:HttpGet("https://raw.githubusercontent.com/fsjvda
 | Config saving | `writefile`, `readfile`, `isfile` and `makefolder` |
 | Popup and dropdown layering | No extra requirement |
 
-Liquid checks for file functions before it writes anything. If the executor blocks them, saving returns `false` and the UI keeps working.
+LoaUI checks for file functions before it writes anything. If the executor blocks them, saving returns `false` and the UI keeps working.
 
 ## First window
 
 ```lua
-local Liquid = loadstring(game:HttpGet("https://raw.githubusercontent.com/fsjvdasw/liquid-ui/main/dist/Liquid.luau"))()
+local LoaUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/fsjvdasw/LoaUI/main/dist/LoaUI.luau"))()
 
-local Window = Liquid:CreateWindow({
+local Window = LoaUI:CreateWindow({
 	Title = "My Script",
 	Subtitle = "v1.0.0",
 	Icon = "droplets",

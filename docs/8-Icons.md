@@ -1,9 +1,9 @@
 # Icons
 
-Liquid uses the [Footagesus icon library](https://github.com/Footagesus/Icons). The library downloads once when the first icon is needed, then keeps a cache.
+LoaUI uses the [Footagesus icon library](https://github.com/Footagesus/Icons). The library downloads once when the first icon is needed, then keeps a cache.
 
 ```lua
-Liquid:SetIcons("lucide")
+LoaUI:SetIcons("lucide")
 ```
 
 Supported sets include `lucide`, `craft`, `geist`, `solar` and `sfsymbols`. The default is `lucide`.
@@ -29,7 +29,7 @@ Icon = "sfsymbols:HouseFill"
 ## Use an icon outside the library
 
 ```lua
-local asset = Liquid.Icons.get("house")
+local asset = LoaUI.Icons.get("house")
 
 local image = Instance.new("ImageLabel")
 image.Image = asset or ""
@@ -37,11 +37,11 @@ image.Size = UDim2.fromOffset(20, 20)
 image.Parent = parent
 ```
 
-`Liquid.Icons.get` returns `nil` when the name is unknown or when the executor blocks the download.
+`LoaUI.Icons.get` returns `nil` when the name is unknown or when the executor blocks the download.
 
 ## Fallback
 
-When the icon library cannot load, Liquid hides the image labels and keeps the text. Nothing in the layout moves and no error reaches your script.
+When the icon library cannot load, LoaUI hides the image labels and keeps the text. Nothing in the layout moves and no error reaches your script.
 
 ## Icon names
 

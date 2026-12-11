@@ -6,8 +6,8 @@ local function check(condition, message)
 	end
 end
 
-local window = Liquid:CreateWindow({
-	Title = "Liquid",
+local window = LoaUI:CreateWindow({
+	Title = "LoaUI",
 	Subtitle = "Smoke",
 	Icon = "droplets",
 	ToggleKey = Enum.KeyCode.RightShift,
@@ -127,7 +127,7 @@ check(#console.lines == 2, "console logged lines")
 console:Clear()
 check(#console.lines == 0, "console cleared")
 
-section:CreateText({ Title = "About", Content = "Liquid is free." })
+section:CreateText({ Title = "About", Content = "LoaUI is free." })
 section:CreateDivider("More")
 section:CreateTag({ Text = "Live", Icon = "dot" })
 check(#section.elements >= 14, "section holds every element")
@@ -151,7 +151,7 @@ window:Popup({
 })
 check(#window.overlayLayer:GetChildren() >= 1, "popup was added")
 
-window:Toast({ Avatar = 1234, Title = "Tester", Subtitle = "Welcome to Liquid" })
+window:Toast({ Avatar = 1234, Title = "Tester", Subtitle = "Welcome to LoaUI" })
 check(#window.toasts == 1, "toast was queued")
 
 local saved = window:Save("smoke")
