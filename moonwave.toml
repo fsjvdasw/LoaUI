@@ -24,11 +24,18 @@ title = "Project"
 label = "GitHub"
 href = "https://github.com/fsjvdasw/LoaUI"
 
-[[navbar.items]]
-href = "https://github.com/fsjvdasw/LoaUI"
-label = "GitHub"
-position = "right"
-
 [home]
 enabled = true
 includeReadme = false
+
+[[home.features]]
+title = "Liquid glass theme"
+description = "Frosted panels sit over an obsidian base, with a soft rim and one cool accent."
+
+[[home.features]]
+title = "Seventeen elements"
+description = "Buttons, toggles, sliders, dropdowns, inputs, keybinds, color pickers, stats, progress, console and more."
+
+[[home.features]]
+title = "One minified file"
+description = "Load it with loadstring, then build your menu in a few lines of Luau."

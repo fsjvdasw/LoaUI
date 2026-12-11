@@ -1,6 +1,6 @@
 # API reference
 
-This page lists every public function in LoaUI 1.0.0.
+Every public function in LoaUI 1.0.0, in one place. This page is separate from the guides.
 
 ## Library
 
@@ -74,7 +74,7 @@ Every control has `Name`, `Flag` and `Destroy`.
 | Toast | `Close()` |
 | Popup | `Close()` |
 
-`silent` applies the value without running the callback. It is useful when you restore state yourself.
+`silent` applies the value without running the callback. Use it when you restore state yourself.
 
 ## Notify options
 

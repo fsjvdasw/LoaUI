@@ -43,4 +43,4 @@ Main:CreateButton({
 7. [Saving](7-Saving.md)
 8. [Icons](8-Icons.md)
 9. [Theming](9-Theming.md)
-10. [API reference](10-API-Reference.md)
+10. [API reference](../api/), in the API tab
